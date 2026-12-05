@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-12-05",
   "curator": {
     "name": "wycocoyu",
     "github": "https://github.com/wycocoyu",
@@ -404,6 +404,23 @@
       "summaryEn": "Google open-source plugin for designing and reviewing software with coding agents.",
       "install": "git clone https://github.com/google/elephant-goldfish-model.git",
       "tags": ["Google", "Design", "Review"]
+    },
+    {
+      "id": "zero-g-offload",
+      "name": "Zero-G Offload",
+      "repo": "ye-mint/zero-g-offload",
+      "url": "https://github.com/ye-mint/zero-g-offload",
+      "category": "acp",
+      "featured": false,
+      "badge": "",
+      "badgeEn": "",
+      "stars": 1,
+      "author": "ye-mint",
+      "mechanism": "MCP App + ACP + CLI",
+      "summary": "规则驱动的子代理卸载引擎与交互式 MCP App 控制面板，将多文件编码、调研与测试循环下沉给 DeepSeek / OpenAI 兼容 API 或外部 CLI，内置双币种计费、上下文负载控制与分级熔断。",
+      "summaryEn": "Rule-governed subagent offloading engine and interactive MCP App dashboard (MCP/ACP/CLI) with context-load routing, dual-currency cost tracking, and scoped circuit breakers.",
+      "install": "git clone https://github.com/ye-mint/zero-g-offload.git && cd zero-g-offload && powershell -ExecutionPolicy Bypass -File ./install.ps1",
+      "tags": ["MCP App", "Subagent", "ACP"]
     }
   ]
 }
